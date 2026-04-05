@@ -1,0 +1,25 @@
+# Predicting Pharmacy Delivery  Feedback Using Machine Learning
+# Python version recommended: 3.9+
+# Install with: pip install -r requirements.txt
+
+# Core data handling
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Machine learning
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Optional: faster GBM alternative (uncomment if network available)
+# xgboost>=1.7.0
+# lightgbm>=3.3.0
+
+# Optional: SHAP explainability (uncomment if network available)
+# shap>=0.41.0
+
+# Notebook support (optional)
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
